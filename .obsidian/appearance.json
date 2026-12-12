@@ -6,5 +6,6 @@
     "hide-links-hover",
     "myStyle",
     "canvas-candy"
-  ]
+  ],
+  "showRibbon": true
 }
