@@ -34,9 +34,23 @@
               "icon": "lucide-file",
               "title": "LTE RRC OTA Packet"
             }
+          },
+          {
+            "id": "dc3e5176ad1d5862",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "conflict-files-obsidian-git.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "conflict-files-obsidian-git"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -231,8 +245,16 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "2019b00a1723bcca",
+  "active": "dc3e5176ad1d5862",
   "lastOpenFiles": [
+    "QCAT log/LTE/LTE RRC OTA Packet.md",
+    "conflict-files-obsidian-git.md",
+    "信道估计与CIR处理.md",
+    "QCAT log/LTE/LTE RLC.md",
+    "QCAT log/LTE/LTE NAS.md",
+    "QCAT log/LTE/LTE MAC.md",
+    "QCAT log/LTE/LL1.md",
+    "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI/file-20260729190859374.png",
     "QCAT log/NR/NR5G ML1.md",
     "QCAT log/NR/NR5G LL1.md",
     "QCAT log/NR/NR5G RRC OTA Packet.md",
@@ -240,10 +262,8 @@
     "QCAT log/LTE/Event.md",
     "QCAT log/LTE/QTrace Event.md",
     "QCAT log/LTE/LRRC_QSH_EVENT_CONN_REL.md",
-    "QCAT log/LTE/LTE RRC OTA Packet.md",
     "QCAT log/目前无法显示的trace.md",
     "DOCs/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI.md",
-    "conflict-files-obsidian-git.md",
     "QCAT log/NR",
     "QCAT log/LTE/ML1.md",
     "QCAT log/测量相关的trace.md",
@@ -264,18 +284,12 @@
     "通信助手.md",
     "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI/file-20260516224549407.png",
     "DOCs/FIR滤波器从零开始学习.md",
-    "DOCs/FIR滤波器从零开始学习_优化版.md",
-    "DOCs/5G通信算法核心概念详解.md",
-    "DOCs/信道估计：从SISO到MIMO（原理与工程对照）.md",
-    "DOCs/测量模块相关知识学习.md",
-    "DOCs/AI协作规则（学习文档整理）.md",
     "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI/file-20260418174541607.png",
     "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI",
     "DOCs/assets",
     "DOCs/images/CableFree-LTE-SINR-Limit.png",
     "DOCs/images/CableFree-LTE-SNR-to-RSRP.png",
     "DOCs/images/CableFree-LTE-RSRQ-reporting-range.png",
-    "DOCs/images/CableFree-LTE-RSRP-Table.png",
     "DOCs/cablefree_page.html",
     "DOCs/arimas_page.html",
     "DOCs/images",

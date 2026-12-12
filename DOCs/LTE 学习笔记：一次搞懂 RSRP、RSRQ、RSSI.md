@@ -200,7 +200,28 @@ RSRP 在本质上就是 dbm/15khz, 所以这里看到的 cell power:-60 dbm/15kz
 ![](assets/LTE%20学习笔记：一次搞懂%20RSRP、RSRQ、RSSI/file-20260517191959068.png)
 可以看到这个到这个区间的时候，仪表的干扰功率已经稳定了
 
-## 7. 参考资料
+# 其他信道相关指标
+我们的仪表测试中针对 PCT/RRM 测试，可以看到给的信道条件的方式是不同的。
+PCT 往往会假设信道条件相对简单，而RRM则不会这么假设从而会给出具体的信道模型
+
+## PCT 相关指标
+
+![](assets/LTE%20学习笔记：一次搞懂%20RSRP、RSRQ、RSSI/file-20260729190859374.png)
+这个截图来自 PCT 用例，38.523-1， case 6.2.3.4
+
+
+| 参数                    | 含义详解                                                                                                                                                                               |
+| --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| cell-specific RS EPRE | 直接决定 LTE 小区的 RSRP                                                                                                                                                                  |
+| SS/PBCH SSS EPRE      | 直接决定 NR 小区的 SS-RSRP                                                                                                                                                                |
+| NocE-UTRA  <br>       | noise power spectral density for E-UTRA Cell<br>即 E-UTRA(LTE)小区的噪声功率谱<br>这种情况下我们就推算出 sinr = -80 - (-95) = 15<br>之所以我们能够直接这么运算是因为这里对噪声谱密度进行过归一化处理。<br>对应的单位为 dbm/scs 或dbm/15khz<br> |
+| NocNR                 | 类似上面                                                                                                                                                                               |
+
+
+
+
+
+# 7. 参考资料
 
 - https://www.cablefree.net/wirelesstechnology/4glte/rsrp-rsrq-measurement-lte/
 - https://arimas.com/2016/04/04/78-rsrp-and-rsrq-measurement-in-lte/

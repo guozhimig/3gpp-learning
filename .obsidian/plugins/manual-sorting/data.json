@@ -10,7 +10,8 @@
         "38331-h50.asn",
         "README.md",
         "通信助手.md",
-        "QCAT log"
+        "QCAT log",
+        "信道估计与CIR处理.md"
       ],
       "sortOrder": "custom"
     },
@@ -64,7 +65,8 @@
         "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI/file-20260516224549407.png",
         "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI/file-20260516230141225.png",
         "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI/file-20260517100733864.png",
-        "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI/file-20260517191959068.png"
+        "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI/file-20260517191959068.png",
+        "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI/file-20260729190859374.png"
       ],
       "sortOrder": "custom"
     },
@@ -102,9 +104,13 @@
     },
     "QCAT log/LTE": {
       "children": [
+        "QCAT log/LTE/assets",
+        "QCAT log/LTE/LTE NAS.md",
         "QCAT log/LTE/LTE RRC OTA Packet.md",
+        "QCAT log/LTE/LTE MAC.md",
+        "QCAT log/LTE/LTE RLC.md",
         "QCAT log/LTE/ML1.md",
-        "QCAT log/LTE/LRRC_QSH_EVENT_CONN_REL.md",
+        "QCAT log/LTE/LL1.md",
         "QCAT log/LTE/QTrace Event.md",
         "QCAT log/LTE/Event.md"
       ],
