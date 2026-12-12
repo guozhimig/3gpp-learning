@@ -104,7 +104,6 @@
     },
     "QCAT log/LTE": {
       "children": [
-        "QCAT log/LTE/assets",
         "QCAT log/LTE/LTE NAS.md",
         "QCAT log/LTE/LTE RRC OTA Packet.md",
         "QCAT log/LTE/LTE MAC.md",

@@ -220,6 +220,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "sheet-plus:创建 Excel 文件": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
