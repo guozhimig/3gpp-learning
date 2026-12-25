@@ -54,26 +54,9 @@
               "icon": "lucide-file",
               "title": "AI协作规则（学习文档整理）"
             }
-          },
-          {
-            "id": "b4c01dd99f8eba5b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "conflict-files-obsidian-git.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "conflict-files-obsidian-git"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -269,10 +252,10 @@
       "sheet-plus:创建 Excel 文件": false
     }
   },
-  "active": "b4c01dd99f8eba5b",
+  "active": "e993771ee998b138",
   "lastOpenFiles": [
-    "DOCs/AI协作规则（学习文档整理）.md",
     "conflict-files-obsidian-git.md",
+    "DOCs/AI协作规则（学习文档整理）.md",
     "QCAT log/LTE/LTE RRC OTA Packet.md",
     "file:C:/Users/guozh/Desktop/内网AI助手_VSCode_Cline使用说明.md",
     "QCAT log/LTE/LTE MAC.md",
