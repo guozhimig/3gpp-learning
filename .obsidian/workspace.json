@@ -15,7 +15,10 @@
               "state": {
                 "file": "QCAT log/LTE/LTE NAS.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "LTE NAS"
@@ -41,12 +44,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "QCAT log/NR/NR5G RRC OTA Packet.md",
+                "file": "DOCs/AI协作规则（学习文档整理）.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "NR5G RRC OTA Packet"
+              "title": "AI协作规则（学习文档整理）"
             }
           }
         ],
