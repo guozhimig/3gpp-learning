@@ -104,7 +104,6 @@
     },
     "QCAT log/LTE": {
       "children": [
-        "QCAT log/LTE/assets",
         "QCAT log/LTE/LTE NAS.md",
         "QCAT log/LTE/LTE RRC OTA Packet.md",
         "QCAT log/LTE/LTE MAC.md",
@@ -114,16 +113,6 @@
         "QCAT log/LTE/QTrace Event.md",
         "QCAT log/LTE/Event.md"
       ],
-      "sortOrder": "custom"
-    },
-    "QCAT log/LTE/assets": {
-      "children": [
-        "QCAT log/LTE/assets/ML1"
-      ],
-      "sortOrder": "custom"
-    },
-    "QCAT log/LTE/assets/ML1": {
-      "children": [],
       "sortOrder": "custom"
     },
     "QCAT log/NR": {
