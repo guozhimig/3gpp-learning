@@ -252,8 +252,11 @@
       "sheet-plus:创建 Excel 文件": false
     }
   },
-  "active": "e993771ee998b138",
+  "active": "069313eba475e1f1",
   "lastOpenFiles": [
+    "RRC/asn.1/38331-f60.asn",
+    "RRC/asn.1",
+    "RRC",
     "DOCs/AI协作规则（学习文档整理）.md",
     "conflict-files-obsidian-git.md",
     "QCAT log/LTE/LTE RRC OTA Packet.md",
@@ -284,7 +287,6 @@
     "Features/Stickers.canvas",
     "Features/Borders.canvas",
     "QCAT log/LTE/Event.md",
-    "QCAT log/LTE/QTrace Event.md",
     "QCAT log/NR",
     "QCAT log/LTE/assets/ML1/file-20260309110745193.png",
     "QCAT log/LTE/assets/ML1/file-20260309110829587.png",
@@ -307,8 +309,6 @@
     "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI/file-20260517100733864.png",
     "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI/file-20260516230141225.png",
     "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI/file-20260516224549407.png",
-    "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI",
-    "DOCs/assets",
-    "DOCs/cablefree_page.html"
+    "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI"
   ]
 }
