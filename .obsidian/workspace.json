@@ -191,7 +191,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "QCAT log/LTE/LTE RRC OTA Packet.md",
+                "file": "RRC/asn.1/38.331 RRC 信令组织方式.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -235,8 +235,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 312.227294921875,
-    "collapsed": true
+    "width": 312.227294921875
   },
   "left-ribbon": {
     "hiddenItems": {
