@@ -44,7 +44,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOCs/3GPP_R17/NR_R17_文档索引.md",
+                "file": "RRC/asn.1/38.331 RRC.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -52,7 +52,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "NR_R17_文档索引"
+              "title": "38.331 RRC"
             }
           }
         ],
@@ -254,7 +254,9 @@
   },
   "active": "069313eba475e1f1",
   "lastOpenFiles": [
-    "RRC/asn.1/38331-f60.asn.md",
+    "DOCs/3GPP_R17/NR_R17_文档索引.md",
+    "RRC/asn.1/38.331 RRC.md",
+    "RRC/asn.1/38.331 RRC 信令组织方式.md",
     "RRC/asn.1/38331-f60.asn",
     "RRC/asn.1",
     "RRC",
@@ -283,11 +285,9 @@
     "QCAT log/LTE/ML1.md",
     "QCAT log/RRC 状态.md",
     "DOCs/assets/LTE 学习笔记：一次搞懂 RSRP、RSRQ、RSSI/file-20260729190859374.png",
-    "DOCs/重心.md",
     "Stencils/Borders Stencil.canvas",
     "Features/Stickers.canvas",
     "Features/Borders.canvas",
-    "QCAT log/LTE/Event.md",
     "QCAT log/NR",
     "QCAT log/LTE/assets/ML1/file-20260309110745193.png",
     "QCAT log/LTE/assets/ML1/file-20260309110829587.png",
