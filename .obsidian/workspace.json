@@ -211,16 +211,6 @@
             }
           },
           {
-            "id": "c5e88a706cc64aef",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
-          },
-          {
             "id": "ad7fed52bad63edd",
             "type": "leaf",
             "state": {
